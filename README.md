@@ -91,6 +91,18 @@ Based on the analysis:
 
 This project demonstrates an end-to-end analytical workflow, combining data preparation, SQL querying, exploratory analysis, visualization and interactive business intelligence reporting.
 
+### Dashboard Preview
+
+#### Page 1 — Customer Churn Overview
+
+![Customer Churn Overview](Dashboard/dashboard_page1_overview.png)
+
+#### Page 2 — Churn Drivers & High-Risk Segments
+
+![Churn Drivers and High-Risk Segments](Dashboard/dashboard_page2_churn_drivers.png)
+
+[View the complete dashboard PDF](Dashboard/IBM_Telco_Customer_Churn_Dashboard.pdf)
+
 It highlights how data analytics can help identify customer churn risks and support data-driven customer retention strategies.
 
 ---

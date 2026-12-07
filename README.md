@@ -101,7 +101,7 @@ This project demonstrates an end-to-end analytical workflow, combining data prep
 
 ![Churn Drivers and High-Risk Segments](Dashboard/dashboard_page2_churn_drivers.png)
 
-[View the complete dashboard PDF](Dashboard/IBM_Telco_Customer_Churn_Dashboard.pdf)
+[View the complete dashboard PDF](Dashboard/IBM_Telco_Customer_Churn_Analysis.pdf)
 
 It highlights how data analytics can help identify customer churn risks and support data-driven customer retention strategies.
 

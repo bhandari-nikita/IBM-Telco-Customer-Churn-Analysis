@@ -1,0 +1,15 @@
+# Local datasets and databases
+Data/*.csv
+Data/*.db
+Data/*.sqlite
+Data/*.sqlite3
+data.docx
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local environment files
+.env
+.venv/
+venv/
